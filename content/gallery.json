@@ -5,7 +5,7 @@
     "tagline": "Photography",
     "location": "Montréal, Canada",
     "description": "Aircraft in motion. Quiet landscapes. People, as they are. A collection of moments through my lens.",
-    "email": "mingyaolee520@gmail.com",
+    "email": "info@mingyao.li",
     "aboutTitle": "",
     "about": "I’m Mingyao, a photographer based in Montréal. My work spans aviation, landscapes and portraits, with an interest in both the energy of flight and the quieter moments on the ground.",
     "aboutImage": "assets/MYL_PTR-13R2_4K.jpg",
@@ -39,7 +39,10 @@
     "aboutImageAlt": "Mingyao Li",
     "footerText": "All rights reserved.",
     "showAbout": true,
-    "showContact": true
+    "showContact": true,
+    "emailActionLabel": "Email me",
+    "copyEmailLabel": "Copy email",
+    "copiedEmailLabel": "Copied"
   },
   "categories": [
     {
